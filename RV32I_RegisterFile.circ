@@ -1,0 +1,1244 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project FileHandleId="a935bfa4-b2f0-4382-b212-7d46a4fbcb7d" source="2.7.2" version="1.0">
+This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+<lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4">
+    <tool name="ROM">
+      <a name="contents">addr/data: 8 8
+0
+</a>
+    </tool>
+  </lib>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
+    <tool name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+  </lib>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="6" map="Button2" name="Menu Tool"/>
+    <tool lib="6" map="Button3" name="Menu Tool"/>
+    <tool lib="6" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="6" name="Poke Tool"/>
+    <tool lib="6" name="Edit Tool"/>
+    <tool lib="6" name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+    <sep/>
+    <tool lib="0" name="Pin">
+      <a name="tristate" val="false"/>
+    </tool>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </tool>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(1360,1230)" to="(1660,1230)"/>
+    <wire from="(460,260)" to="(460,520)"/>
+    <wire from="(420,2240)" to="(420,2370)"/>
+    <wire from="(800,3440)" to="(1180,3440)"/>
+    <wire from="(1620,1100)" to="(1860,1100)"/>
+    <wire from="(800,2110)" to="(800,2180)"/>
+    <wire from="(1000,570)" to="(1000,1020)"/>
+    <wire from="(670,3870)" to="(670,3900)"/>
+    <wire from="(1840,1320)" to="(1840,1590)"/>
+    <wire from="(1360,990)" to="(1610,990)"/>
+    <wire from="(670,3070)" to="(670,3100)"/>
+    <wire from="(420,1020)" to="(660,1020)"/>
+    <wire from="(800,1310)" to="(800,1400)"/>
+    <wire from="(420,1980)" to="(660,1980)"/>
+    <wire from="(1830,1310)" to="(1830,1570)"/>
+    <wire from="(380,610)" to="(380,1470)"/>
+    <wire from="(600,2420)" to="(600,2570)"/>
+    <wire from="(1070,640)" to="(1250,640)"/>
+    <wire from="(1360,1510)" to="(1800,1510)"/>
+    <wire from="(680,520)" to="(680,560)"/>
+    <wire from="(680,1480)" to="(680,1520)"/>
+    <wire from="(680,3720)" to="(680,3760)"/>
+    <wire from="(1600,1030)" to="(1860,1030)"/>
+    <wire from="(870,120)" to="(1150,120)"/>
+    <wire from="(970,540)" to="(1250,540)"/>
+    <wire from="(600,2710)" to="(670,2710)"/>
+    <wire from="(120,540)" to="(580,540)"/>
+    <wire from="(420,130)" to="(420,250)"/>
+    <wire from="(800,1980)" to="(1070,1980)"/>
+    <wire from="(400,580)" to="(400,1030)"/>
+    <wire from="(1360,1490)" to="(1790,1490)"/>
+    <wire from="(600,2710)" to="(600,2840)"/>
+    <wire from="(1750,1230)" to="(1860,1230)"/>
+    <wire from="(800,1600)" to="(800,1670)"/>
+    <wire from="(1360,1210)" to="(1650,1210)"/>
+    <wire from="(120,810)" to="(170,810)"/>
+    <wire from="(420,2370)" to="(420,2520)"/>
+    <wire from="(550,550)" to="(550,640)"/>
+    <wire from="(670,3200)" to="(670,3230)"/>
+    <wire from="(420,1310)" to="(660,1310)"/>
+    <wire from="(420,2110)" to="(660,2110)"/>
+    <wire from="(1170,740)" to="(1170,3310)"/>
+    <wire from="(690,3050)" to="(800,3050)"/>
+    <wire from="(120,820)" to="(160,820)"/>
+    <wire from="(1200,770)" to="(1250,770)"/>
+    <wire from="(800,2240)" to="(800,2320)"/>
+    <wire from="(690,3850)" to="(800,3850)"/>
+    <wire from="(680,650)" to="(680,690)"/>
+    <wire from="(680,4010)" to="(680,4050)"/>
+    <wire from="(600,2840)" to="(670,2840)"/>
+    <wire from="(1650,1130)" to="(1860,1130)"/>
+    <wire from="(1100,670)" to="(1250,670)"/>
+    <wire from="(120,510)" to="(250,510)"/>
+    <wire from="(1090,660)" to="(1090,2240)"/>
+    <wire from="(1010,580)" to="(1010,1170)"/>
+    <wire from="(420,2660)" to="(420,2790)"/>
+    <wire from="(600,2840)" to="(600,2980)"/>
+    <wire from="(800,4250)" to="(1240,4250)"/>
+    <wire from="(800,2520)" to="(1110,2520)"/>
+    <wire from="(1000,570)" to="(1250,570)"/>
+    <wire from="(1360,1470)" to="(1780,1470)"/>
+    <wire from="(670,3330)" to="(670,3360)"/>
+    <wire from="(680,1740)" to="(680,1770)"/>
+    <wire from="(420,1600)" to="(660,1600)"/>
+    <wire from="(420,2240)" to="(660,2240)"/>
+    <wire from="(800,2370)" to="(1100,2370)"/>
+    <wire from="(550,640)" to="(660,640)"/>
+    <wire from="(540,380)" to="(540,530)"/>
+    <wire from="(690,3180)" to="(800,3180)"/>
+    <wire from="(1610,1020)" to="(1860,1020)"/>
+    <wire from="(680,140)" to="(680,180)"/>
+    <wire from="(680,780)" to="(680,820)"/>
+    <wire from="(680,2540)" to="(680,2580)"/>
+    <wire from="(680,4140)" to="(680,4180)"/>
+    <wire from="(800,2370)" to="(800,2470)"/>
+    <wire from="(140,130)" to="(420,130)"/>
+    <wire from="(1780,1260)" to="(1860,1260)"/>
+    <wire from="(1150,120)" to="(1150,500)"/>
+    <wire from="(120,600)" to="(390,600)"/>
+    <wire from="(800,2790)" to="(1130,2790)"/>
+    <wire from="(1360,1190)" to="(1640,1190)"/>
+    <wire from="(120,610)" to="(380,610)"/>
+    <wire from="(1230,800)" to="(1250,800)"/>
+    <wire from="(800,760)" to="(980,760)"/>
+    <wire from="(230,760)" to="(230,3450)"/>
+    <wire from="(190,800)" to="(190,4000)"/>
+    <wire from="(120,620)" to="(370,620)"/>
+    <wire from="(410,590)" to="(410,1180)"/>
+    <wire from="(1620,1010)" to="(1860,1010)"/>
+    <wire from="(420,2790)" to="(420,2930)"/>
+    <wire from="(1180,750)" to="(1180,3440)"/>
+    <wire from="(120,630)" to="(360,630)"/>
+    <wire from="(670,3460)" to="(670,3490)"/>
+    <wire from="(1680,1160)" to="(1860,1160)"/>
+    <wire from="(420,2370)" to="(660,2370)"/>
+    <wire from="(800,2660)" to="(800,2750)"/>
+    <wire from="(120,640)" to="(350,640)"/>
+    <wire from="(1130,700)" to="(1250,700)"/>
+    <wire from="(690,3310)" to="(800,3310)"/>
+    <wire from="(310,680)" to="(310,2380)"/>
+    <wire from="(680,270)" to="(680,310)"/>
+    <wire from="(680,910)" to="(680,950)"/>
+    <wire from="(680,1870)" to="(680,1910)"/>
+    <wire from="(120,650)" to="(340,650)"/>
+    <wire from="(600,60)" to="(600,170)"/>
+    <wire from="(1360,1170)" to="(1630,1170)"/>
+    <wire from="(270,720)" to="(270,2940)"/>
+    <wire from="(1030,600)" to="(1250,600)"/>
+    <wire from="(120,660)" to="(330,660)"/>
+    <wire from="(600,3100)" to="(670,3100)"/>
+    <wire from="(1580,1060)" to="(1860,1060)"/>
+    <wire from="(600,3900)" to="(670,3900)"/>
+    <wire from="(870,370)" to="(1130,370)"/>
+    <wire from="(1360,1450)" to="(1770,1450)"/>
+    <wire from="(390,1320)" to="(660,1320)"/>
+    <wire from="(1100,670)" to="(1100,2370)"/>
+    <wire from="(580,510)" to="(660,510)"/>
+    <wire from="(120,670)" to="(320,670)"/>
+    <wire from="(170,810)" to="(170,4130)"/>
+    <wire from="(680,4270)" to="(680,4320)"/>
+    <wire from="(270,2940)" to="(660,2940)"/>
+    <wire from="(120,680)" to="(310,680)"/>
+    <wire from="(350,640)" to="(350,1860)"/>
+    <wire from="(280,2800)" to="(660,2800)"/>
+    <wire from="(600,3900)" to="(600,4040)"/>
+    <wire from="(340,1990)" to="(660,1990)"/>
+    <wire from="(600,3100)" to="(600,3230)"/>
+    <wire from="(160,4260)" to="(660,4260)"/>
+    <wire from="(120,690)" to="(300,690)"/>
+    <wire from="(1810,1290)" to="(1860,1290)"/>
+    <wire from="(670,390)" to="(670,420)"/>
+    <wire from="(670,1190)" to="(670,1220)"/>
+    <wire from="(120,700)" to="(290,700)"/>
+    <wire from="(670,2950)" to="(670,2980)"/>
+    <wire from="(670,3590)" to="(670,3620)"/>
+    <wire from="(800,3180)" to="(1160,3180)"/>
+    <wire from="(390,600)" to="(390,1320)"/>
+    <wire from="(420,2660)" to="(660,2660)"/>
+    <wire from="(110,60)" to="(600,60)"/>
+    <wire from="(800,2790)" to="(800,2880)"/>
+    <wire from="(800,1600)" to="(1040,1600)"/>
+    <wire from="(690,3440)" to="(800,3440)"/>
+    <wire from="(1020,590)" to="(1020,1310)"/>
+    <wire from="(120,710)" to="(280,710)"/>
+    <wire from="(680,1040)" to="(680,1080)"/>
+    <wire from="(250,3190)" to="(660,3190)"/>
+    <wire from="(680,2000)" to="(680,2040)"/>
+    <wire from="(50,670)" to="(80,670)"/>
+    <wire from="(310,2380)" to="(660,2380)"/>
+    <wire from="(1360,1430)" to="(1760,1430)"/>
+    <wire from="(120,720)" to="(270,720)"/>
+    <wire from="(1190,760)" to="(1190,3570)"/>
+    <wire from="(1360,1150)" to="(1620,1150)"/>
+    <wire from="(190,4000)" to="(660,4000)"/>
+    <wire from="(600,3230)" to="(670,3230)"/>
+    <wire from="(1710,1190)" to="(1860,1190)"/>
+    <wire from="(200,3860)" to="(660,3860)"/>
+    <wire from="(120,730)" to="(260,730)"/>
+    <wire from="(1160,730)" to="(1250,730)"/>
+    <wire from="(120,740)" to="(250,740)"/>
+    <wire from="(660,1470)" to="(660,1480)"/>
+    <wire from="(420,3850)" to="(420,3990)"/>
+    <wire from="(420,3050)" to="(420,3180)"/>
+    <wire from="(1360,1010)" to="(1600,1010)"/>
+    <wire from="(600,3230)" to="(600,3360)"/>
+    <wire from="(120,750)" to="(240,750)"/>
+    <wire from="(800,1720)" to="(1050,1720)"/>
+    <wire from="(800,500)" to="(1120,500)"/>
+    <wire from="(220,3580)" to="(660,3580)"/>
+    <wire from="(120,760)" to="(230,760)"/>
+    <wire from="(1060,630)" to="(1250,630)"/>
+    <wire from="(670,520)" to="(670,550)"/>
+    <wire from="(670,1480)" to="(670,1510)"/>
+    <wire from="(670,3720)" to="(670,3750)"/>
+    <wire from="(420,2790)" to="(660,2790)"/>
+    <wire from="(690,1170)" to="(800,1170)"/>
+    <wire from="(690,2930)" to="(800,2930)"/>
+    <wire from="(120,770)" to="(220,770)"/>
+    <wire from="(690,3570)" to="(800,3570)"/>
+    <wire from="(1610,1090)" to="(1860,1090)"/>
+    <wire from="(1110,680)" to="(1110,2520)"/>
+    <wire from="(680,1330)" to="(680,1370)"/>
+    <wire from="(680,2130)" to="(680,2170)"/>
+    <wire from="(120,780)" to="(210,780)"/>
+    <wire from="(640,120)" to="(660,120)"/>
+    <wire from="(1360,1410)" to="(1750,1410)"/>
+    <wire from="(600,3360)" to="(670,3360)"/>
+    <wire from="(1840,1320)" to="(1860,1320)"/>
+    <wire from="(120,790)" to="(200,790)"/>
+    <wire from="(800,3570)" to="(1190,3570)"/>
+    <wire from="(120,800)" to="(190,800)"/>
+    <wire from="(420,3180)" to="(420,3310)"/>
+    <wire from="(1130,370)" to="(1130,520)"/>
+    <wire from="(600,3360)" to="(600,3490)"/>
+    <wire from="(670,4010)" to="(670,4040)"/>
+    <wire from="(800,3990)" to="(1220,3990)"/>
+    <wire from="(1740,1220)" to="(1860,1220)"/>
+    <wire from="(1030,600)" to="(1030,1460)"/>
+    <wire from="(1360,1130)" to="(1610,1130)"/>
+    <wire from="(670,650)" to="(670,680)"/>
+    <wire from="(1190,760)" to="(1250,760)"/>
+    <wire from="(800,3050)" to="(800,3140)"/>
+    <wire from="(690,500)" to="(800,500)"/>
+    <wire from="(690,1460)" to="(800,1460)"/>
+    <wire from="(690,3700)" to="(800,3700)"/>
+    <wire from="(1200,770)" to="(1200,3700)"/>
+    <wire from="(680,1620)" to="(680,1660)"/>
+    <wire from="(680,2260)" to="(680,2300)"/>
+    <wire from="(800,2110)" to="(1080,2110)"/>
+    <wire from="(800,3850)" to="(800,3950)"/>
+    <wire from="(600,3490)" to="(670,3490)"/>
+    <wire from="(1090,660)" to="(1250,660)"/>
+    <wire from="(990,560)" to="(1250,560)"/>
+    <wire from="(200,790)" to="(200,3860)"/>
+    <wire from="(1640,1120)" to="(1860,1120)"/>
+    <wire from="(640,110)" to="(640,120)"/>
+    <wire from="(420,3310)" to="(420,3440)"/>
+    <wire from="(1360,1110)" to="(1600,1110)"/>
+    <wire from="(690,370)" to="(870,370)"/>
+    <wire from="(600,3490)" to="(600,3620)"/>
+    <wire from="(870,370)" to="(870,440)"/>
+    <wire from="(240,750)" to="(240,3320)"/>
+    <wire from="(120,550)" to="(550,550)"/>
+    <wire from="(1360,1390)" to="(1740,1390)"/>
+    <wire from="(670,4140)" to="(670,4170)"/>
+    <wire from="(670,140)" to="(670,170)"/>
+    <wire from="(670,780)" to="(670,810)"/>
+    <wire from="(670,1740)" to="(670,1770)"/>
+    <wire from="(670,2540)" to="(670,2570)"/>
+    <wire from="(1140,250)" to="(1140,510)"/>
+    <wire from="(420,3050)" to="(660,3050)"/>
+    <wire from="(800,3180)" to="(800,3270)"/>
+    <wire from="(420,3850)" to="(660,3850)"/>
+    <wire from="(690,630)" to="(800,630)"/>
+    <wire from="(1360,1050)" to="(1860,1050)"/>
+    <wire from="(210,90)" to="(250,90)"/>
+    <wire from="(120,590)" to="(410,590)"/>
+    <wire from="(120,560)" to="(540,560)"/>
+    <wire from="(690,3990)" to="(800,3990)"/>
+    <wire from="(1120,690)" to="(1120,2660)"/>
+    <wire from="(680,2390)" to="(680,2430)"/>
+    <wire from="(120,570)" to="(530,570)"/>
+    <wire from="(320,670)" to="(320,2250)"/>
+    <wire from="(280,710)" to="(280,2800)"/>
+    <wire from="(1120,530)" to="(1250,530)"/>
+    <wire from="(1120,690)" to="(1250,690)"/>
+    <wire from="(600,2980)" to="(670,2980)"/>
+    <wire from="(600,3620)" to="(670,3620)"/>
+    <wire from="(1220,790)" to="(1250,790)"/>
+    <wire from="(600,2980)" to="(600,3100)"/>
+    <wire from="(600,420)" to="(670,420)"/>
+    <wire from="(600,1220)" to="(670,1220)"/>
+    <wire from="(530,900)" to="(660,900)"/>
+    <wire from="(1770,1250)" to="(1860,1250)"/>
+    <wire from="(600,1220)" to="(600,1360)"/>
+    <wire from="(600,3620)" to="(600,3750)"/>
+    <wire from="(360,630)" to="(360,1730)"/>
+    <wire from="(420,3440)" to="(420,3570)"/>
+    <wire from="(600,420)" to="(600,550)"/>
+    <wire from="(1040,610)" to="(1040,1600)"/>
+    <wire from="(1360,1090)" to="(1590,1090)"/>
+    <wire from="(670,4270)" to="(670,4300)"/>
+    <wire from="(1590,1030)" to="(1590,1040)"/>
+    <wire from="(670,270)" to="(670,300)"/>
+    <wire from="(670,910)" to="(670,940)"/>
+    <wire from="(670,1870)" to="(670,1900)"/>
+    <wire from="(1020,590)" to="(1250,590)"/>
+    <wire from="(420,3180)" to="(660,3180)"/>
+    <wire from="(370,1610)" to="(660,1610)"/>
+    <wire from="(690,760)" to="(800,760)"/>
+    <wire from="(690,1720)" to="(800,1720)"/>
+    <wire from="(690,2520)" to="(800,2520)"/>
+    <wire from="(1360,1370)" to="(1730,1370)"/>
+    <wire from="(1670,1150)" to="(1860,1150)"/>
+    <wire from="(250,160)" to="(250,510)"/>
+    <wire from="(800,3310)" to="(800,3390)"/>
+    <wire from="(120,530)" to="(540,530)"/>
+    <wire from="(690,4120)" to="(800,4120)"/>
+    <wire from="(680,2680)" to="(680,2720)"/>
+    <wire from="(1210,780)" to="(1210,3850)"/>
+    <wire from="(250,160)" to="(460,160)"/>
+    <wire from="(380,1470)" to="(660,1470)"/>
+    <wire from="(600,3750)" to="(670,3750)"/>
+    <wire from="(600,550)" to="(670,550)"/>
+    <wire from="(600,1510)" to="(670,1510)"/>
+    <wire from="(400,1030)" to="(660,1030)"/>
+    <wire from="(420,2930)" to="(420,3050)"/>
+    <wire from="(680,3450)" to="(680,3460)"/>
+    <wire from="(530,570)" to="(530,900)"/>
+    <wire from="(420,370)" to="(420,500)"/>
+    <wire from="(600,1510)" to="(600,1650)"/>
+    <wire from="(420,1170)" to="(420,1310)"/>
+    <wire from="(420,3570)" to="(420,3700)"/>
+    <wire from="(600,550)" to="(600,680)"/>
+    <wire from="(290,2670)" to="(660,2670)"/>
+    <wire from="(350,1860)" to="(660,1860)"/>
+    <wire from="(1600,1010)" to="(1600,1030)"/>
+    <wire from="(1150,720)" to="(1250,720)"/>
+    <wire from="(1360,1350)" to="(1720,1350)"/>
+    <wire from="(800,890)" to="(990,890)"/>
+    <wire from="(170,4130)" to="(660,4130)"/>
+    <wire from="(670,1040)" to="(670,1070)"/>
+    <wire from="(670,2000)" to="(670,2030)"/>
+    <wire from="(800,1460)" to="(1030,1460)"/>
+    <wire from="(420,3310)" to="(660,3310)"/>
+    <wire from="(690,890)" to="(800,890)"/>
+    <wire from="(1130,520)" to="(1250,520)"/>
+    <wire from="(690,1850)" to="(800,1850)"/>
+    <wire from="(600,3750)" to="(600,3900)"/>
+    <wire from="(300,2530)" to="(660,2530)"/>
+    <wire from="(800,3440)" to="(800,3520)"/>
+    <wire from="(690,4250)" to="(800,4250)"/>
+    <wire from="(1800,1280)" to="(1860,1280)"/>
+    <wire from="(680,2810)" to="(680,2850)"/>
+    <wire from="(1600,1080)" to="(1860,1080)"/>
+    <wire from="(1050,620)" to="(1250,620)"/>
+    <wire from="(800,1310)" to="(1020,1310)"/>
+    <wire from="(320,2250)" to="(660,2250)"/>
+    <wire from="(800,1170)" to="(800,1230)"/>
+    <wire from="(600,4040)" to="(670,4040)"/>
+    <wire from="(1360,1070)" to="(1580,1070)"/>
+    <wire from="(600,680)" to="(670,680)"/>
+    <wire from="(260,3060)" to="(660,3060)"/>
+    <wire from="(1700,1180)" to="(1860,1180)"/>
+    <wire from="(1130,700)" to="(1130,2790)"/>
+    <wire from="(540,380)" to="(660,380)"/>
+    <wire from="(410,1180)" to="(660,1180)"/>
+    <wire from="(1290,660)" to="(1400,660)"/>
+    <wire from="(1140,510)" to="(1250,510)"/>
+    <wire from="(800,3310)" to="(1170,3310)"/>
+    <wire from="(420,500)" to="(420,630)"/>
+    <wire from="(690,120)" to="(870,120)"/>
+    <wire from="(1610,990)" to="(1610,1020)"/>
+    <wire from="(600,4040)" to="(600,4170)"/>
+    <wire from="(420,1460)" to="(420,1600)"/>
+    <wire from="(600,680)" to="(600,810)"/>
+    <wire from="(870,120)" to="(870,190)"/>
+    <wire from="(1120,500)" to="(1120,530)"/>
+    <wire from="(1360,1030)" to="(1590,1030)"/>
+    <wire from="(670,1330)" to="(670,1360)"/>
+    <wire from="(970,540)" to="(970,630)"/>
+    <wire from="(670,2130)" to="(670,2160)"/>
+    <wire from="(230,3450)" to="(660,3450)"/>
+    <wire from="(800,3570)" to="(800,3660)"/>
+    <wire from="(420,3440)" to="(660,3440)"/>
+    <wire from="(690,1020)" to="(800,1020)"/>
+    <wire from="(690,1980)" to="(800,1980)"/>
+    <wire from="(1050,620)" to="(1050,1720)"/>
+    <wire from="(800,2930)" to="(800,3010)"/>
+    <wire from="(420,3700)" to="(420,3850)"/>
+    <wire from="(1730,1210)" to="(1860,1210)"/>
+    <wire from="(1180,750)" to="(1250,750)"/>
+    <wire from="(1360,970)" to="(1620,970)"/>
+    <wire from="(600,2570)" to="(670,2570)"/>
+    <wire from="(600,4170)" to="(670,4170)"/>
+    <wire from="(210,780)" to="(210,3710)"/>
+    <wire from="(870,250)" to="(870,310)"/>
+    <wire from="(800,1850)" to="(1060,1850)"/>
+    <wire from="(600,170)" to="(670,170)"/>
+    <wire from="(600,810)" to="(670,810)"/>
+    <wire from="(600,1770)" to="(670,1770)"/>
+    <wire from="(1360,1330)" to="(1710,1330)"/>
+    <wire from="(600,4300)" to="(600,4350)"/>
+    <wire from="(1830,1310)" to="(1860,1310)"/>
+    <wire from="(1630,1110)" to="(1860,1110)"/>
+    <wire from="(420,630)" to="(420,760)"/>
+    <wire from="(600,2570)" to="(600,2710)"/>
+    <wire from="(1080,650)" to="(1250,650)"/>
+    <wire from="(690,250)" to="(870,250)"/>
+    <wire from="(600,4170)" to="(600,4300)"/>
+    <wire from="(420,3990)" to="(420,4120)"/>
+    <wire from="(600,170)" to="(600,300)"/>
+    <wire from="(600,810)" to="(600,940)"/>
+    <wire from="(600,1770)" to="(600,1900)"/>
+    <wire from="(1150,500)" to="(1250,500)"/>
+    <wire from="(1220,790)" to="(1220,3990)"/>
+    <wire from="(670,1620)" to="(670,1650)"/>
+    <wire from="(670,2260)" to="(670,2290)"/>
+    <wire from="(420,370)" to="(660,370)"/>
+    <wire from="(250,740)" to="(250,3190)"/>
+    <wire from="(800,1460)" to="(800,1550)"/>
+    <wire from="(420,1170)" to="(660,1170)"/>
+    <wire from="(420,2930)" to="(660,2930)"/>
+    <wire from="(420,3570)" to="(660,3570)"/>
+    <wire from="(460,130)" to="(460,160)"/>
+    <wire from="(690,1310)" to="(800,1310)"/>
+    <wire from="(690,2110)" to="(800,2110)"/>
+    <wire from="(800,500)" to="(800,580)"/>
+    <wire from="(680,3070)" to="(680,3110)"/>
+    <wire from="(800,3700)" to="(800,3810)"/>
+    <wire from="(680,3870)" to="(680,3910)"/>
+    <wire from="(800,3850)" to="(1210,3850)"/>
+    <wire from="(600,1900)" to="(670,1900)"/>
+    <wire from="(1620,970)" to="(1620,1010)"/>
+    <wire from="(600,300)" to="(600,420)"/>
+    <wire from="(600,4300)" to="(670,4300)"/>
+    <wire from="(330,660)" to="(330,2120)"/>
+    <wire from="(600,300)" to="(670,300)"/>
+    <wire from="(600,940)" to="(670,940)"/>
+    <wire from="(1360,1590)" to="(1840,1590)"/>
+    <wire from="(290,700)" to="(290,2670)"/>
+    <wire from="(1360,1310)" to="(1700,1310)"/>
+    <wire from="(1140,710)" to="(1140,2930)"/>
+    <wire from="(980,550)" to="(1250,550)"/>
+    <wire from="(800,3700)" to="(1200,3700)"/>
+    <wire from="(460,130)" to="(660,130)"/>
+    <wire from="(420,760)" to="(420,890)"/>
+    <wire from="(420,1720)" to="(420,1850)"/>
+    <wire from="(1600,1080)" to="(1600,1110)"/>
+    <wire from="(1760,1240)" to="(1860,1240)"/>
+    <wire from="(600,1900)" to="(600,2030)"/>
+    <wire from="(420,4120)" to="(420,4250)"/>
+    <wire from="(1210,780)" to="(1250,780)"/>
+    <wire from="(420,2520)" to="(420,2660)"/>
+    <wire from="(600,940)" to="(600,1070)"/>
+    <wire from="(1590,1070)" to="(1590,1090)"/>
+    <wire from="(1580,1060)" to="(1580,1070)"/>
+    <wire from="(800,2240)" to="(1090,2240)"/>
+    <wire from="(1060,630)" to="(1060,1850)"/>
+    <wire from="(670,2390)" to="(670,2420)"/>
+    <wire from="(420,500)" to="(660,500)"/>
+    <wire from="(800,630)" to="(800,720)"/>
+    <wire from="(420,1460)" to="(660,1460)"/>
+    <wire from="(420,3700)" to="(660,3700)"/>
+    <wire from="(690,1600)" to="(800,1600)"/>
+    <wire from="(690,2240)" to="(800,2240)"/>
+    <wire from="(370,620)" to="(370,1610)"/>
+    <wire from="(800,4120)" to="(1230,4120)"/>
+    <wire from="(980,550)" to="(980,760)"/>
+    <wire from="(800,3990)" to="(800,4070)"/>
+    <wire from="(1660,1140)" to="(1860,1140)"/>
+    <wire from="(680,3200)" to="(680,3240)"/>
+    <wire from="(1360,1290)" to="(1690,1290)"/>
+    <wire from="(1110,680)" to="(1250,680)"/>
+    <wire from="(1630,1110)" to="(1630,1170)"/>
+    <wire from="(1230,800)" to="(1230,4120)"/>
+    <wire from="(1620,1100)" to="(1620,1150)"/>
+    <wire from="(420,4250)" to="(420,4350)"/>
+    <wire from="(120,520)" to="(460,520)"/>
+    <wire from="(600,2030)" to="(670,2030)"/>
+    <wire from="(1610,1090)" to="(1610,1130)"/>
+    <wire from="(600,1070)" to="(670,1070)"/>
+    <wire from="(420,250)" to="(420,370)"/>
+    <wire from="(460,260)" to="(660,260)"/>
+    <wire from="(870,250)" to="(1140,250)"/>
+    <wire from="(1360,1570)" to="(1830,1570)"/>
+    <wire from="(540,770)" to="(660,770)"/>
+    <wire from="(680,1730)" to="(680,1740)"/>
+    <wire from="(1660,1140)" to="(1660,1230)"/>
+    <wire from="(420,890)" to="(420,1020)"/>
+    <wire from="(420,1850)" to="(420,1980)"/>
+    <wire from="(600,2030)" to="(600,2160)"/>
+    <wire from="(1650,1130)" to="(1650,1210)"/>
+    <wire from="(800,1720)" to="(800,1790)"/>
+    <wire from="(1150,720)" to="(1150,3050)"/>
+    <wire from="(800,2660)" to="(1120,2660)"/>
+    <wire from="(800,4120)" to="(800,4210)"/>
+    <wire from="(670,2680)" to="(670,2710)"/>
+    <wire from="(420,630)" to="(660,630)"/>
+    <wire from="(800,760)" to="(800,850)"/>
+    <wire from="(580,510)" to="(580,540)"/>
+    <wire from="(800,2520)" to="(800,2610)"/>
+    <wire from="(420,3990)" to="(660,3990)"/>
+    <wire from="(690,2370)" to="(800,2370)"/>
+    <wire from="(540,560)" to="(540,770)"/>
+    <wire from="(800,630)" to="(970,630)"/>
+    <wire from="(600,1070)" to="(600,1220)"/>
+    <wire from="(1010,580)" to="(1250,580)"/>
+    <wire from="(1640,1120)" to="(1640,1190)"/>
+    <wire from="(800,2930)" to="(1140,2930)"/>
+    <wire from="(1360,1550)" to="(1820,1550)"/>
+    <wire from="(1790,1270)" to="(1860,1270)"/>
+    <wire from="(1880,1330)" to="(1880,1390)"/>
+    <wire from="(1690,1170)" to="(1690,1290)"/>
+    <wire from="(680,3330)" to="(680,3370)"/>
+    <wire from="(1240,810)" to="(1250,810)"/>
+    <wire from="(120,580)" to="(400,580)"/>
+    <wire from="(1070,640)" to="(1070,1980)"/>
+    <wire from="(600,2160)" to="(670,2160)"/>
+    <wire from="(600,1360)" to="(670,1360)"/>
+    <wire from="(100,830)" to="(100,880)"/>
+    <wire from="(1680,1160)" to="(1680,1270)"/>
+    <wire from="(1670,1150)" to="(1670,1250)"/>
+    <wire from="(1140,710)" to="(1250,710)"/>
+    <wire from="(420,1980)" to="(420,2110)"/>
+    <wire from="(990,560)" to="(990,890)"/>
+    <wire from="(600,2160)" to="(600,2290)"/>
+    <wire from="(800,890)" to="(800,960)"/>
+    <wire from="(1720,1200)" to="(1720,1350)"/>
+    <wire from="(1690,1170)" to="(1860,1170)"/>
+    <wire from="(420,1020)" to="(420,1170)"/>
+    <wire from="(360,1730)" to="(660,1730)"/>
+    <wire from="(670,2810)" to="(670,2840)"/>
+    <wire from="(680,3460)" to="(680,3490)"/>
+    <wire from="(1360,1270)" to="(1680,1270)"/>
+    <wire from="(420,760)" to="(660,760)"/>
+    <wire from="(1710,1190)" to="(1710,1330)"/>
+    <wire from="(420,1720)" to="(660,1720)"/>
+    <wire from="(420,2520)" to="(660,2520)"/>
+    <wire from="(420,4120)" to="(660,4120)"/>
+    <wire from="(1700,1180)" to="(1700,1310)"/>
+    <wire from="(690,2660)" to="(800,2660)"/>
+    <wire from="(800,1850)" to="(800,1930)"/>
+    <wire from="(800,4250)" to="(800,4330)"/>
+    <wire from="(600,1360)" to="(600,1510)"/>
+    <wire from="(800,1170)" to="(1010,1170)"/>
+    <wire from="(1240,810)" to="(1240,4250)"/>
+    <wire from="(1760,1240)" to="(1760,1430)"/>
+    <wire from="(1590,1070)" to="(1860,1070)"/>
+    <wire from="(1360,1530)" to="(1810,1530)"/>
+    <wire from="(800,3050)" to="(1150,3050)"/>
+    <wire from="(1750,1230)" to="(1750,1410)"/>
+    <wire from="(600,2290)" to="(670,2290)"/>
+    <wire from="(330,2120)" to="(660,2120)"/>
+    <wire from="(1740,1220)" to="(1740,1390)"/>
+    <wire from="(600,1650)" to="(600,1770)"/>
+    <wire from="(600,1650)" to="(670,1650)"/>
+    <wire from="(800,1020)" to="(1000,1020)"/>
+    <wire from="(220,770)" to="(220,3580)"/>
+    <wire from="(1730,1210)" to="(1730,1370)"/>
+    <wire from="(1900,1170)" to="(1990,1170)"/>
+    <wire from="(1040,610)" to="(1250,610)"/>
+    <wire from="(1160,730)" to="(1160,3180)"/>
+    <wire from="(1820,1300)" to="(1860,1300)"/>
+    <wire from="(420,2110)" to="(420,2240)"/>
+    <wire from="(1790,1270)" to="(1790,1490)"/>
+    <wire from="(600,2290)" to="(600,2420)"/>
+    <wire from="(1780,1260)" to="(1780,1470)"/>
+    <wire from="(800,1980)" to="(800,2050)"/>
+    <wire from="(420,1310)" to="(420,1460)"/>
+    <wire from="(1770,1250)" to="(1770,1450)"/>
+    <wire from="(420,250)" to="(660,250)"/>
+    <wire from="(420,890)" to="(660,890)"/>
+    <wire from="(420,1850)" to="(660,1850)"/>
+    <wire from="(420,4250)" to="(660,4250)"/>
+    <wire from="(240,3320)" to="(660,3320)"/>
+    <wire from="(690,2790)" to="(800,2790)"/>
+    <wire from="(800,1020)" to="(800,1100)"/>
+    <wire from="(260,730)" to="(260,3060)"/>
+    <wire from="(1360,1250)" to="(1670,1250)"/>
+    <wire from="(1270,820)" to="(1270,870)"/>
+    <wire from="(1170,740)" to="(1250,740)"/>
+    <wire from="(680,390)" to="(680,430)"/>
+    <wire from="(680,1190)" to="(680,1230)"/>
+    <wire from="(680,2950)" to="(680,2990)"/>
+    <wire from="(1080,650)" to="(1080,2110)"/>
+    <wire from="(680,3590)" to="(680,3630)"/>
+    <wire from="(1820,1300)" to="(1820,1550)"/>
+    <wire from="(1590,1040)" to="(1860,1040)"/>
+    <wire from="(1810,1290)" to="(1810,1530)"/>
+    <wire from="(550,110)" to="(640,110)"/>
+    <wire from="(1720,1200)" to="(1860,1200)"/>
+    <wire from="(600,2420)" to="(670,2420)"/>
+    <wire from="(160,820)" to="(160,4260)"/>
+    <wire from="(300,690)" to="(300,2530)"/>
+    <wire from="(340,650)" to="(340,1990)"/>
+    <wire from="(210,3710)" to="(660,3710)"/>
+    <wire from="(1800,1280)" to="(1800,1510)"/>
+    <wire from="(420,1600)" to="(420,1720)"/>
+    <comp lib="4" loc="(690,3050)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1360,970)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r0"/>
+    </comp>
+    <comp lib="4" loc="(690,1460)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(680,2580)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="4" loc="(690,3850)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="2" loc="(80,670)" name="Demultiplexer">
+      <a name="select" val="5"/>
+      <a name="disabled" val="0"/>
+    </comp>
+    <comp lib="4" loc="(690,1310)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1360,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r6"/>
+    </comp>
+    <comp lib="4" loc="(690,2790)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(680,690)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="2" loc="(1290,660)" name="Multiplexer">
+      <a name="select" val="5"/>
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,3270)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r23"/>
+    </comp>
+    <comp lib="4" loc="(690,1020)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,3700)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,3310)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,2370)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,760)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,1170)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(680,1230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="4" loc="(690,4120)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,2240)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(680,3110)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="4" loc="(690,3990)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1400,660)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="32"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="RD1"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(680,3910)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,2180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r15"/>
+    </comp>
+    <comp lib="0" loc="(800,2320)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r16"/>
+    </comp>
+    <comp lib="4" loc="(690,890)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,1100)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r7"/>
+    </comp>
+    <comp lib="0" loc="(800,2470)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r17"/>
+    </comp>
+    <comp lib="0" loc="(800,3390)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r24"/>
+    </comp>
+    <comp lib="0" loc="(210,90)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(250,90)" name="Tunnel">
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,2610)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r18"/>
+    </comp>
+    <comp lib="0" loc="(680,2430)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,2750)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r19"/>
+    </comp>
+    <comp lib="0" loc="(1360,1470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r25"/>
+    </comp>
+    <comp lib="0" loc="(680,1770)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1990,1170)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="32"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="RD2"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(1360,1250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r14"/>
+    </comp>
+    <comp lib="0" loc="(680,2990)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,3760)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,2880)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r20"/>
+    </comp>
+    <comp lib="0" loc="(1360,1330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r18"/>
+    </comp>
+    <comp lib="0" loc="(680,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,560)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r22"/>
+    </comp>
+    <comp lib="0" loc="(680,1080)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,1230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r8"/>
+    </comp>
+    <comp lib="0" loc="(1360,1010)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r2"/>
+    </comp>
+    <comp lib="0" loc="(800,3810)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r27"/>
+    </comp>
+    <comp lib="0" loc="(680,2300)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(870,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r2"/>
+    </comp>
+    <comp lib="0" loc="(1360,1270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r15"/>
+    </comp>
+    <comp lib="0" loc="(680,3630)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,1660)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1110)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r7"/>
+    </comp>
+    <comp lib="0" loc="(680,2850)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="2" loc="(1900,1170)" name="Multiplexer">
+      <a name="select" val="5"/>
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1360,990)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r1"/>
+    </comp>
+    <comp lib="0" loc="(1360,1490)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r26"/>
+    </comp>
+    <comp lib="0" loc="(800,3950)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r28"/>
+    </comp>
+    <comp lib="0" loc="(680,4320)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1550)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r29"/>
+    </comp>
+    <comp lib="0" loc="(800,580)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r3"/>
+    </comp>
+    <comp lib="0" loc="(1360,1030)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r3"/>
+    </comp>
+    <comp lib="0" loc="(1360,1190)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r11"/>
+    </comp>
+    <comp lib="0" loc="(800,1400)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r9"/>
+    </comp>
+    <comp lib="0" loc="(680,950)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r19"/>
+    </comp>
+    <comp lib="0" loc="(680,430)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,3490)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,2170)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,4070)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r29"/>
+    </comp>
+    <comp lib="0" loc="(1360,1430)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r23"/>
+    </comp>
+    <comp lib="0" loc="(1360,1130)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r8"/>
+    </comp>
+    <comp lib="0" loc="(1360,1510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r27"/>
+    </comp>
+    <comp lib="0" loc="(680,1520)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,720)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r4"/>
+    </comp>
+    <comp lib="0" loc="(800,4330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r31"/>
+    </comp>
+    <comp lib="0" loc="(1360,1290)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r16"/>
+    </comp>
+    <comp lib="0" loc="(1360,1390)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r21"/>
+    </comp>
+    <comp lib="0" loc="(1360,1370)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r20"/>
+    </comp>
+    <comp lib="0" loc="(800,1550)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r10"/>
+    </comp>
+    <comp lib="0" loc="(1360,1150)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r9"/>
+    </comp>
+    <comp lib="0" loc="(800,3520)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r25"/>
+    </comp>
+    <comp lib="0" loc="(680,3370)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1050)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r4"/>
+    </comp>
+    <comp lib="0" loc="(800,4210)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r30"/>
+    </comp>
+    <comp lib="0" loc="(1360,1450)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r24"/>
+    </comp>
+    <comp lib="0" loc="(1360,1570)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r30"/>
+    </comp>
+    <comp lib="0" loc="(680,2040)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,310)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,820)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(680,4180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(1360,1210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r12"/>
+    </comp>
+    <comp lib="4" loc="(690,250)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,850)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r5"/>
+    </comp>
+    <comp lib="0" loc="(680,2720)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,3660)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r26"/>
+    </comp>
+    <comp lib="0" loc="(1360,1310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r17"/>
+    </comp>
+    <comp lib="4" loc="(690,4250)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,1600)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,3440)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1270,870)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="width" val="5"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="rs1"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(680,1370)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="4" loc="(690,3180)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,120)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,1670)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r11"/>
+    </comp>
+    <comp lib="4" loc="(690,1720)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,1790)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r12"/>
+    </comp>
+    <comp lib="0" loc="(1360,1170)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r10"/>
+    </comp>
+    <comp lib="4" loc="(690,370)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,2930)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(100,880)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="width" val="5"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="rd(WriteAddress)"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(1360,1530)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r28"/>
+    </comp>
+    <comp lib="6" loc="(1285,40)" name="Text">
+      <a name="text" val="32-Bit Register File"/>
+      <a name="font" val="SansSerif bold 18"/>
+    </comp>
+    <comp lib="4" loc="(690,2660)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1360,1070)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r5"/>
+    </comp>
+    <comp lib="4" loc="(690,1850)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(680,3240)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(800,1930)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r13"/>
+    </comp>
+    <comp lib="4" loc="(690,1980)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,3010)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r21"/>
+    </comp>
+    <comp lib="4" loc="(690,630)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,2050)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r14"/>
+    </comp>
+    <comp lib="0" loc="(1360,1590)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r31"/>
+    </comp>
+    <comp lib="0" loc="(1880,1390)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="width" val="5"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="rs2"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="4" loc="(690,2110)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1360,1230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r13"/>
+    </comp>
+    <comp lib="0" loc="(140,130)" name="Pin">
+      <a name="width" val="32"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="wd(WriteData)"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(680,4050)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="4" loc="(690,2520)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(800,960)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r6"/>
+    </comp>
+    <comp lib="0" loc="(870,190)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r0"/>
+    </comp>
+    <comp lib="4" loc="(690,3570)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="4" loc="(690,500)" name="Register">
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(550,110)" name="Constant">
+      <a name="width" val="32"/>
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(680,1910)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RST"/>
+    </comp>
+    <comp lib="0" loc="(110,60)" name="Clock">
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(800,3140)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r22"/>
+    </comp>
+    <comp lib="0" loc="(870,310)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="width" val="32"/>
+      <a name="label" val="r1"/>
+    </comp>
+    <comp lib="0" loc="(50,670)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="rw(RegWrite)"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+  </circuit>
+</project>
